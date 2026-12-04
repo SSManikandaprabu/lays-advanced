@@ -1,16 +1,20 @@
-# React + Vite
+# Lay's® — Crafted for Crunch (Advanced Web Experience)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Interactive Lay's® flagship web experience built with **React 19** and **Vite**.
 
-Currently, two official plugins are available:
+## Live Site
+- **GitHub Pages**: https://ssmanikandaprabu.github.io/lays-advanced/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Interactive Parallax Hero**: Switchable hero flavor spotlights with studio photography and floating Lay's® packets.
+- **Featured Spotlight & Flavor Vault**: Filterable lineup (`Classic`, `Wavy`, `Kettle Cooked`, `Flamin' Hot`, `Limited Edition`), search, and nutrition/crunch specs modal.
+- **The Lay's Crunch Lab**: Interactive cut-thickness cross-section comparator and 24-hour farm-to-bag timeline.
+- **Recipes Bento Grid**: Asymmetric recipe showcase with checkable ingredient lists and step-by-step instructions.
+- **Where to Buy & Snack Stash**: Interactive store locator modal and slide-over shopping bag drawer.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Development
+```bash
+npm install
+npm run dev
+npm run build
+```
